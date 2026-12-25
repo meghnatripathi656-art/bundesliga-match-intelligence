@@ -1,5 +1,5 @@
 # Bundesliga Match Intelligence
-
+**Live app:** https://bundesliga-match-intelligence-u2jgfvwunqrw96hvgzmjwp.streamlit.app/
 Elo ratings, season simulations and home advantage for the 1. and 2. Bundesliga, built on
 16 seasons (2010/11 to 2025/26) of data from the free OpenLigaDB API and stored in PostgreSQL.
 
